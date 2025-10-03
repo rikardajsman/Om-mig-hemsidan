@@ -1,0 +1,30 @@
+h1 {
+    color: rgb(10, 10, 10);
+    text-align: center;
+}
+body {
+    background-image: url("pexels-pixabay-208755.jpg");
+    font-family: arial;
+    font-size: 1,5rem;
+    background-size: cover;      
+    background-position: center;
+}
+
+li {
+    margin-bottom: 2%;
+    color: rgb(255, 255, 255);
+}
+img {
+    width: 20%;
+    border-radius: 4%;
+}
+
+h3 {
+    color: white;
+}
+
+button {
+    height: 5vh;
+    width: 25%;
+    background-image: url("pexels-pixabay-208755.jpg");
+}
